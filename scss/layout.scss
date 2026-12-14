@@ -109,6 +109,8 @@ body {
 }
 .main-visual {
   position: relative;
+  overflow: hidden;
+  height: 100svh;
   .slogan {
     position: absolute;
     color: #fff;
